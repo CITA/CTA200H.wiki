@@ -86,7 +86,7 @@ In the first week students will work on homework problems related to the first w
 The problem set will be divided into smaller assignments to be handed in every couple of days. Assignments will be posted here once announced.
 
 ===Project===
-In the second week students will work on a project supplied either by their supervisor or the instructor. The project is due by noon, Monday May 20th
+In the second week students will work on a project supplied either by their supervisor or the instructor. The project is due by 5:00pm, Monday May 20th 2024.
 
 [[Project Instructions and Template|https://github.com/CITA/CTA200H/tree/master/projects]]
 
