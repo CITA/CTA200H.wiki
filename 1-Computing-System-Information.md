@@ -1,6 +1,6 @@
-# CTA200 2021 Computing Information Sheet
+# CTA200 2024 Computing Information Sheet
 
-Welcome to the CITA Computing Course 2023! A course account is assigned to you and an instruction has been emailed to you. Below is some information to get you started with the CITA computing resources.
+Welcome to the CITA Computing Course 2024! A course account is assigned to you and an instruction has been emailed to you. Below is some information to get you started with the CITA computing resources.
 
 For more information, please visit the CITA Wiki at [http://wiki.cita.utoronto.ca](https://wiki.cita.utoronto.ca/index.php/Welcome_to_the_CITA_Wiki).
 
@@ -67,7 +67,7 @@ Material for the first lecture, Scientific computing workflow in Linux, can be a
 
 ## Software Environment
 
-CITA servers run Linux CentOS 6 and 7 and come with the usual compilers (gcc, gfortran, icc, ifort), python, scientific software including Matlab, Mathematica (limited number of licenses), IDL, and libraries such as OpenMPI, fftw, gsl and much more. Multiple versions of most libraries exist according to need and are activated using the **modules** environment. For example, to view the available modules type:
+CITA servers run Rocky Linux and come with the usual compilers (gcc, gfortran, icc, ifort), python, scientific software including Matlab, Mathematica (limited number of licenses), IDL, and libraries such as OpenMPI, fftw, gsl and much more. Multiple versions of most libraries exist according to need and are activated using the **modules** environment. For example, to view the available modules type:
 
 `module avail`
 
@@ -77,7 +77,7 @@ and to load a particular set of modules type e.g.,
 
 This would load version 5.4.0 of the gnu compilers along with the OpenMPI libraries and compilation wrappers for parallel programmes. Type `module` alone to see the various options available with the module command.
 
-For **Python**, the current latest versions on our system are 2.7.14 and 3.6.4. New python programs should be developed with the latest Python interpreter and Python modules to keep up with bug-fixes. However, we may use an older module in this course for compatibility reason.
+For **Python**, the current latest versions on our system are intel-python 3.9 and 3.10.2. New python programs should be developed with the latest Python interpreter and Python modules to keep up with bug-fixes. However, we may use an older module in this course for compatibility reason.
 
 `module load gcc/5.4.0 python/2.7.12`
 
